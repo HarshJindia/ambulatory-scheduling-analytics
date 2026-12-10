@@ -4,9 +4,6 @@ Which clinics and appointment types have the most missed visits? Does the no-sho
 
 I built a scheduling report around 12,000 synthetic appointments across five clinics. SQL prepares the data and calculates the reporting metrics. The Power BI report lets a clinic manager filter by clinic and visit type, then look at monthly trends and booking lead time.
 
-![Static preview of appointments, no-show rate, cancellation rate and scheduling trends](docs/dashboard-preview.png)
-
-*Static preview generated from the SQL results. Open the Power BI project to use the filters.*
 
 ## What the run shows
 
