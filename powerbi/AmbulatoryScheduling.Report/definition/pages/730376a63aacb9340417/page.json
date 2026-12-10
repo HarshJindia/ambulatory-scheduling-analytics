@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "730376a63aacb9340417",
+  "displayName": "Scheduling overview",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

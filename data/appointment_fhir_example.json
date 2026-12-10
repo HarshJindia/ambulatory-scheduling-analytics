@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Appointment",
+        "id": "APPT-000001",
+        "status": "fulfilled",
+        "appointmentType": {
+          "text": "Follow-up"
+        },
+        "created": "2025-07-14",
+        "start": "2025-07-16T14:00:00Z",
+        "end": "2025-07-16T14:30:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Location/riverside",
+              "display": "Riverside"
+            },
+            "status": "accepted"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Appointment",
+        "id": "APPT-000003",
+        "status": "noshow",
+        "appointmentType": {
+          "text": "Follow-up"
+        },
+        "created": "2025-10-24",
+        "start": "2025-10-28T14:00:00Z",
+        "end": "2025-10-28T14:30:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Location/harbor",
+              "display": "Harbor"
+            },
+            "status": "accepted"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Appointment",
+        "id": "APPT-000027",
+        "status": "cancelled",
+        "appointmentType": {
+          "text": "Follow-up"
+        },
+        "created": "2025-09-06",
+        "start": "2025-10-30T14:00:00Z",
+        "end": "2025-10-30T14:30:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Location/harbor",
+              "display": "Harbor"
+            },
+            "status": "accepted"
+          }
+        ]
+      }
+    }
+  ]
+}

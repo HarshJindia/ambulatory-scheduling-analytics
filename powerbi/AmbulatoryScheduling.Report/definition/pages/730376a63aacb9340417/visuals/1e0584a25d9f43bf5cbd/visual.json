@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "1e0584a25d9f43bf5cbd",
+  "position": {
+    "x": 20,
+    "y": 12,
+    "width": 712,
+    "height": 96,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Ambulatory scheduling",
+                    "textStyle": {
+                      "fontSize": "27pt",
+                      "fontWeight": "bold",
+                      "color": "#17354D"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "2025 clinic operations  |  Synthetic appointment data",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#43596B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
