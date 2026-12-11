@@ -30,6 +30,24 @@ The data is generated in Python. The three example JSON records show how a subse
 
 I opened and refreshed the report in Power BI Desktop on Windows and checked the totals against the SQL output. Selecting Riverside showed 2,106 appointments and a 13.8% no-show rate.
 
+## FHIR appointment import
+
+The [Python importer](scripts/import_fhir_appointments.py) reads FHIR R4 Appointment data into a [SQLite table](sql/fhir_appointments.sql). It keeps appointment status, timestamps, visit type and a location reference when present. Patient and provider details, visit notes and reasons are left out. This import has its own database, so the Power BI dashboard still uses the full synthetic dataset.
+
+```bash
+python scripts/import_fhir_appointments.py
+```
+
+The included synthetic example loads three appointments into `local/fhir_appointments.sqlite`, one each with status `fulfilled`, `noshow` and `cancelled`. Running it again updates the same three rows. Use `--input path/to/response.json` to import a saved FHIR response.
+
+To make a live, read-only request, use an [Epic sandbox OAuth access token](https://fhir.epic.com/Documentation?docId=patientfacingfhirapps) with Appointment search access, set it as `EPIC_SANDBOX_TOKEN` in your local environment, and run:
+
+```bash
+python scripts/import_fhir_appointments.py --sandbox-patient TEST_PATIENT_FHIR_ID
+```
+
+Use a documented sandbox test patient with appointment data. The direct Epic sandbox request returned HTTP 401 without authentication. The JSON-to-SQL import was verified locally with synthetic data, and the authenticated request still needs to be run.
+
 ## Rebuild the data
 
 The core workflow uses Python 3 and its built-in SQLite module. From this folder, run:
