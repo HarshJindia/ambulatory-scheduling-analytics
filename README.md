@@ -4,6 +4,9 @@ Which clinics and appointment types have the most missed visits? Does the no-sho
 
 I built a scheduling report around 12,000 synthetic appointments across five clinics. SQL prepares the data and calculates the reporting metrics. The Power BI report lets a clinic manager filter by clinic and visit type, then look at monthly trends and booking lead time.
 
+![Power BI Desktop report showing 12,000 synthetic appointments and no-show rates by month, clinic, booking lead time, and visit type](docs/powerbi-desktop.png)
+
+*Report in Power BI Desktop after refreshing, with all clinics and visit types selected.*
 
 ## What the run shows
 
@@ -26,7 +29,7 @@ The data is generated in Python. The three example JSON records show how a subse
 2. Select **Home → Refresh** to load the embedded data into the model.
 3. The unfiltered page should show 12,000 appointments, an 11.2% no-show rate, an 8.6% cancellation rate, and 16 days of median booking lead. Use the **Clinic** and **Visit type** dropdowns to filter the page.
 
-The project files were checked against Microsoft’s published report schemas and the model’s embedded CSV was compared with the SQL export. Opening the report, refreshing it and checking filter behavior in Power BI Desktop are the remaining Windows checks.
+I opened and refreshed the report in Power BI Desktop on Windows and checked the totals against the SQL output. Selecting Riverside showed 2,106 appointments and a 13.8% no-show rate.
 
 ## Rebuild the data
 
