@@ -6,7 +6,6 @@ I built a scheduling report around 12,000 synthetic appointments across five cli
 
 ![Power BI Desktop report showing 12,000 synthetic appointments and no-show rates by month, clinic, booking lead time, and visit type](docs/powerbi-desktop.png)
 
-*Report in Power BI Desktop after refreshing, with all clinics and visit types selected.*
 
 ## What the run shows
 
