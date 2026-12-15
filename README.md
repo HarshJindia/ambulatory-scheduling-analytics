@@ -30,6 +30,18 @@ The data is generated in Python. The three example JSON records show how a subse
 
 I opened and refreshed the report in Power BI Desktop on Windows and checked the totals against the SQL output. Selecting Riverside showed 2,106 appointments and a 13.8% no-show rate.
 
+## Dimensional modeling exercise
+
+I used the same synthetic appointments to build a small star schema in SQLite. The fact table has one row per appointment. Clinic, calendar date and visit type each have their own dimension table. The fact has two date keys, one for the booking date and one for the scheduled date. The monthly report uses the scheduled date.
+
+This exercise practices dimensional reporting with a custom schema and synthetic data. The [walkthrough](docs/appointment-star.md) shows the joins and explains how I checked the totals after changing the data model.
+
+```bash
+python scripts/build_reporting_model.py
+```
+
+The script saves the SQLite database in `local/` and exports the [star schema KPIs](results/star_schema_kpis.csv). It checks appointment IDs, dimension keys and every KPI row against the original SQL report.
+
 ## FHIR appointment import
 
 The [Python importer](scripts/import_fhir_appointments.py) reads FHIR R4 Appointment data into a [SQLite table](sql/fhir_appointments.sql). It keeps appointment status, timestamps, visit type and a location reference when present. Patient and provider details, visit notes and reasons are left out. This import has its own database, so the Power BI dashboard still uses the full synthetic dataset.
